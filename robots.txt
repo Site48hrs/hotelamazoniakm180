@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hotelamazoniakm180.com.br/sitemap.xml
